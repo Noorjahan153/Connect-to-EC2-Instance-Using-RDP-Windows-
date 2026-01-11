@@ -1,12 +1,13 @@
 1 What is EC2?
-Amazon EC2 (Elastic Compute Cloud) is an AWS service that provides resizable virtual servers in the cloud, which we can use to run applications without managing physical hardware.
+
+- Amazon EC2 (Elastic Compute Cloud) is an AWS service that provides resizable virtual servers in the cloud, which we can use to run applications without managing physical hardware.
 
 2 Which port is required for RDP and why?
-Answer:
+
 - Port 3389 is required for RDP because Remote Desktop Protocol uses this port to establish a connection to Windows instances.
 
 3 Can we use SSH to connect to a Windows EC2 instance?
-Answer:
+
 - No, SSH is used for Linux instances. Windows EC2 instances use RDP for remote access.
 
 PRACTICAL :
